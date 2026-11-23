@@ -93,6 +93,12 @@ th, td { padding: .35rem .6rem; border-bottom: 1px solid var(--border); vertical
 /* Long displayed formulas scroll inside themselves instead of widening the page */
 mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; padding: .2rem 0; }
 
+/* Links to the other posts of a series */
+.series { max-width: var(--measure); margin: 2rem 0 0; color: var(--muted); font-size: .95rem; }
+.series a { text-decoration: none; }
+.series a:hover { text-decoration: underline; }
+.series [aria-current] { color: #111; }
+
 /* Newer / older */
 .post-nav { display: flex; flex-wrap: wrap; gap: .8rem 2.5rem; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--border); max-width: var(--measure); }
 .post-nav a { text-decoration: none; }

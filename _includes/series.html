@@ -1,0 +1,16 @@
+{%- comment -%}
+  Links between posts that share a series. In a post's header write, e.g.,
+    series: "Ещё про сорок третью комнату"
+  and every post with the same line gets a list of all of them, oldest first.
+{%- endcomment -%}
+{%- if page.series %}
+  {%- assign series_posts = site.posts | where: "series", page.series | reverse %}
+  {%- if series_posts.size > 1 %}
+<p class="series">{{ page.series }}:
+    {%- for p in series_posts %}
+      {%- if p.url == page.url %} <span aria-current="page">{{ p.title }}</span>{% else %} <a href="{{ p.url }}">{{ p.title }}</a>{% endif %}
+      {%- unless forloop.last %} ·{% endunless %}
+    {%- endfor %}
+</p>
+  {%- endif %}
+{%- endif %}
