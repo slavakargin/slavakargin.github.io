@@ -14,7 +14,7 @@ $$
 \end{aligned}
 $$
 
-where the infimum is over positive matrices $$b$$ with $$\mathcal C_b-\eta\succeq0$$. It is true, for every real $$z$$. The proof is in the manuscript. Here I only want to say how I think about it, because the formula looked strange to me at first and now it looks a bit less strange.
+where the infimum is over positive matrices $$b$$ with $$\mathcal C_b-\eta\succeq0$$. It is true, for every real $$z$$. The proof is in the [manuscript](https://arxiv.org/abs/2610.15180). Here I only want to say how I think about it, because the formula looked strange to me at first and now it looks a bit less strange.
 
 <!--more-->
 
